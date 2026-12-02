@@ -1,5 +1,12 @@
 # FontExtractor
 
+<p align="left">
+  <strong>Português (Brasil)</strong> ·
+  <a href="README.en.md">English</a> ·
+  <a href="README.es.md">Español</a> ·
+  <a href="README.zh-CN.md">简体中文</a>
+</p>
+
 > [!IMPORTANT]
 > **Aviso sobre uso de Inteligência Artificial:** Este projeto foi desenvolvido com o auxílio de Inteligência Artificial (IA, especificamente o Gemini 4 Neon) na escrita e estruturação do código. Todo o código-fonte é aberto para auditoria, revisão e melhorias pela comunidade.
 
