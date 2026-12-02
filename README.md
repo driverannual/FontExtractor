@@ -1,6 +1,6 @@
 # FontExtractor
 
-> [!IMPORTANTE]
+> [!IMPORTANT]
 > **Aviso sobre uso de Inteligência Artificial:** Este projeto foi desenvolvido com o auxílio de Inteligência Artificial (IA, especificamente o Gemini 4 Neon) na escrita e estruturação do código. Todo o código-fonte é aberto para auditoria, revisão e melhorias pela comunidade.
 
 **FontExtractor** é um aplicativo desktop nativo para Windows (WinUI 3 / .NET 8) criado para visualizar, selecionar e organizar localmente fontes sincronizadas pelo Adobe Creative Cloud.
