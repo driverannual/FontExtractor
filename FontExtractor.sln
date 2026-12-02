@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37710.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FontExtractor", "FontExtractor.csproj", "{47A87637-D3D3-444E-8C22-E79E3C11D040}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{47A87637-D3D3-444E-8C22-E79E3C11D040}.Debug|Any CPU.ActiveCfg = Debug|x64
+		{47A87637-D3D3-444E-8C22-E79E3C11D040}.Debug|Any CPU.Build.0 = Debug|x64
+		{47A87637-D3D3-444E-8C22-E79E3C11D040}.Debug|x64.ActiveCfg = Debug|x64
+		{47A87637-D3D3-444E-8C22-E79E3C11D040}.Debug|x64.Build.0 = Debug|x64
+		{47A87637-D3D3-444E-8C22-E79E3C11D040}.Debug|x86.ActiveCfg = Debug|x86
+		{47A87637-D3D3-444E-8C22-E79E3C11D040}.Debug|x86.Build.0 = Debug|x86
+		{47A87637-D3D3-444E-8C22-E79E3C11D040}.Release|Any CPU.ActiveCfg = Release|x64
+		{47A87637-D3D3-444E-8C22-E79E3C11D040}.Release|Any CPU.Build.0 = Release|x64
+		{47A87637-D3D3-444E-8C22-E79E3C11D040}.Release|x64.ActiveCfg = Release|x64
+		{47A87637-D3D3-444E-8C22-E79E3C11D040}.Release|x64.Build.0 = Release|x64
+		{47A87637-D3D3-444E-8C22-E79E3C11D040}.Release|x86.ActiveCfg = Release|x86
+		{47A87637-D3D3-444E-8C22-E79E3C11D040}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9C74DC7C-07A1-458E-A341-6495188D83F1}
+	EndGlobalSection
+EndGlobal
