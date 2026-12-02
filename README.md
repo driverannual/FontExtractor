@@ -5,6 +5,8 @@
 
 **FontExtractor** é um aplicativo desktop nativo para Windows (WinUI 3 / .NET 8) criado para visualizar, selecionar e organizar localmente fontes sincronizadas pelo Adobe Creative Cloud.
 
+![image](fontExtractor.png)
+
 ---
 
 ## Recursos
